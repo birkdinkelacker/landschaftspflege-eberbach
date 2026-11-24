@@ -27,6 +27,18 @@
       "text": "Gepflegte Sträucher und Beete auf einem Gartengrundstück am Hang."
     },
     {
+      "title": "Garten mit Sitzplatz",
+      "image": "/images/garten-mit-sitzplatz.jpg",
+      "alt": "Grüner Rasen und ein mit Natursteinen eingefasster Kiesplatz mit Sitzgruppe und weißem Sonnenschirm",
+      "text": "Ein Garten mit Rasenfläche und einem von Natursteinen eingefassten Sitzplatz."
+    },
+    {
+      "title": "Garten mit bewachsener Grundstücksgrenze",
+      "image": "/images/garten-mit-bewachsener-grenze.jpg",
+      "alt": "Garten mit Rasen, Sträuchern und dichtem Bewuchs entlang eines Zauns",
+      "text": "Grünfläche mit Sträuchern und dichtem Bewuchs an der Grundstücksgrenze."
+    },
+    {
       "title": "Heckenschnitt an der Grundstücksgrenze",
       "image": "/images/heckenschnitt-vorderansicht.jpg",
       "alt": "Geschnittene grüne Hecke neben einem gepflasterten Gehweg",
@@ -139,6 +151,18 @@
       "image": "/images/transport.jpeg",
       "alt": "Unimog mit Kran auf Transportanhänger",
       "text": "Ein Kran wird mit dem Unimog zur Baustelle transportiert."
+    },
+    {
+      "title": "Unimog mit Ladefläche",
+      "image": "/images/unimog-mit-ladeflaeche.jpg",
+      "alt": "Hellgrüner Unimog mit hölzernen Bordwandaufsätzen auf einem nassen Betriebshof",
+      "text": "Unimog mit Ladefläche und erhöhten Bordwänden für Transportarbeiten."
+    },
+    {
+      "title": "Brennholztransport mit dem Unimog",
+      "image": "/images/unimog-mit-brennholz.jpg",
+      "alt": "Heckansicht eines hellgrünen Unimogs mit Brennholz auf der Ladefläche",
+      "text": "Brennholz auf der Ladefläche des Unimogs, bereit für den Transport."
     },
     {
       "title": "Transportfahrzeug mit Anhänger",
