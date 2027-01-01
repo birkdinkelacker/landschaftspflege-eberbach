@@ -15,12 +15,6 @@
       "text": "Baumstämme werden mit dem Ladekran auf den Anhänger verladen."
     },
     {
-      "title": "Pritschen-Lkw am Waldrand",
-      "image": "/images/pritschen-lkw-am-waldrand.jpg",
-      "alt": "Orangefarbener Pritschen-Lkw in Seitenansicht auf einem Waldweg",
-      "text": "Seitenansicht des Pritschen-Lkw auf einem Waldweg."
-    },
-    {
       "title": "Gartenpflege am Hang",
       "image": "/images/garten-hang-uebersicht.jpg",
       "alt": "Garten am Hang mit geschnittenen Sträuchern, Blumen und einer weißen Bank",
@@ -49,18 +43,6 @@
       "image": "/images/baum-und-heckenschnitt.jpg",
       "alt": "Geschnittene Hecke mit Schnittgut auf ausgelegten Planen",
       "text": "Das Schnittgut wird auf Planen aufgefangen und für den Abtransport gesammelt."
-    },
-    {
-      "title": "Gehölze am Parkplatz",
-      "image": "/images/gehoelze-am-parkplatz.jpg",
-      "alt": "Dichte Bäume und Sträucher entlang eines gepflasterten Parkplatzes",
-      "text": "Bäume und dichter Bewuchs entlang einer gepflasterten Parkfläche."
-    },
-    {
-      "title": "Gehölze an der Zufahrt",
-      "image": "/images/gehoelze-an-der-zufahrt.jpg",
-      "alt": "Hohe Sträucher und Bäume neben einer gepflasterten Zufahrt",
-      "text": "Blick auf die Gehölze entlang der Zufahrt."
     },
     {
       "title": "Gehölze an der Garageneinfahrt",
@@ -117,10 +99,10 @@
       "text": "Ein Hang wird freigeschnitten. Das Schnittgut wird gehäckselt und abtransportiert."
     },
     {
-      "title": "Kettenbagger bei Erdarbeiten",
+      "title": "3,5 to Mobilbagger bei Erdarbeiten",
       "image": "/images/0659bffe-0abd-46d7-aa06-81481cf265ad.jpg",
       "alt": "Gelber Kettenbagger mit gefüllter Schaufel an einem Erdaushub",
-      "text": "Erdarbeiten mit dem Kettenbagger auf einem Hanggrundstück."
+      "text": "Erdarbeiten mit dem Bagger auf einem Hanggrundstück."
     },
     {
       "title": "Erdarbeiten und Natursteinmauer",
@@ -135,12 +117,6 @@
       "text": "Mobilbagger bei Erdarbeiten auf einer baumbestandenen Fläche."
     },
     {
-      "title": "Mobilbagger auf einer Waldfläche",
-      "image": "/images/mobilbagger-auf-waldflaeche.jpg",
-      "alt": "Grüner Mobilbagger mit ausgefahrenen Stützen zwischen Bäumen",
-      "text": "Mobilbagger mit ausgefahrenen Stützen zwischen den Bäumen."
-    },
-    {
       "title": "Kompakter Baggerlader",
       "image": "/images/kompakter-baggerlader.jpg",
       "alt": "Grüner Baggerlader mit Frontschaufel und Heckbagger",
@@ -151,12 +127,6 @@
       "image": "/images/transport.jpeg",
       "alt": "Unimog mit Kran auf Transportanhänger",
       "text": "Ein Kran wird mit dem Unimog zur Baustelle transportiert."
-    },
-    {
-      "title": "Unimog mit Ladefläche",
-      "image": "/images/unimog-mit-ladeflaeche.jpg",
-      "alt": "Hellgrüner Unimog mit hölzernen Bordwandaufsätzen auf einem nassen Betriebshof",
-      "text": "Unimog mit Ladefläche und erhöhten Bordwänden für Transportarbeiten."
     },
     {
       "title": "Brennholztransport mit dem Unimog",
@@ -181,36 +151,6 @@
       "image": "/images/traktor-mit-frontlader.jpg",
       "alt": "Hellgrüner Traktor mit Frontlader und Ladefläche vor einer Halle",
       "text": "Traktor mit Frontlader und Ladefläche für Transport- und Ladearbeiten."
-    },
-    {
-      "title": "Traktor in der Fahrzeughalle",
-      "image": "/images/traktor-in-fahrzeughalle.jpg",
-      "alt": "Hellgrüner Traktor mit Frontlader in einer Fahrzeughalle",
-      "text": "Blick auf den Traktor mit Frontlader in der Fahrzeughalle."
-    },
-    {
-      "title": "Pritschen-Lkw",
-      "image": "/images/pritschen-lkw.jpg",
-      "alt": "Orangefarbener Pritschen-Lkw auf einer gepflasterten Fläche",
-      "text": "Pritschen-Lkw mit offener Ladefläche für Transporte."
-    },
-    {
-      "title": "Pritschen-Lkw – Frontansicht",
-      "image": "/images/pritschen-lkw-frontansicht.jpg",
-      "alt": "Frontansicht eines orangefarbenen Pritschen-Lkw auf einem Waldweg",
-      "text": "Frontansicht des Pritschen-Lkw auf einem Waldweg."
-    },
-    {
-      "title": "Pritschen-Lkw – Heckansicht",
-      "image": "/images/pritschen-lkw-heckansicht.jpg",
-      "alt": "Heckansicht eines orangefarbenen Pritschen-Lkw mit geschlossener Heckbordwand",
-      "text": "Heckansicht mit Ladefläche und Anhängerkupplung."
-    },
-    {
-      "title": "Pritschen-Lkw am Wiesenrand",
-      "image": "/images/pritschen-lkw-am-wiesenrand.jpg",
-      "alt": "Orangefarbener Pritschen-Lkw von schräg hinten an einer Wiese",
-      "text": "Pritschen-Lkw am Rand einer Wiese."
     },
     {
       "title": "Einachser mit Bodenfräse",
