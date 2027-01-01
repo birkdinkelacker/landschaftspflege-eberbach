@@ -24,7 +24,7 @@
     },
     {
       "title": "Transporte, Baulogistik und Baggerarbeiten",
-      "text": "Wir übernehmen Transporte, unterstützen Sie bei der Baulogistik und führen Baggerarbeiten rund um Haus und Garten aus. Mit unserer Erfahrung und dem passenden Fuhrpark bewegen wir Materialien und Maschinen und bereiten Flächen für Ihr Vorhaben vor. So greifen die einzelnen Arbeitsschritte ineinander, Ihr Projekt kommt voran und Sie sparen wertvolle Zeit und Organisationsaufwand.",
+      "text": "Wir übernehmen Material- und Maschinentransporte mit 7,5 to LKW, unterstützen Sie bei der Baulogistik und führen kleinere Baggerarbeiten rund um Haus und Garten aus. Mit dem passenden Fuhrpark bewegen wir Materialien und Maschinen und bereiten Flächen für Ihr Vorhaben vor. So greifen die einzelnen Arbeitsschritte ineinander, Ihr Projekt kommt voran und Sie sparen wertvolle Zeit und Organisationsaufwand.",
       "image": "/images/0659bffe-0abd-46d7-aa06-81481cf265ad.jpg",
       "alt": "Unimog mit einem Kran auf einem Transportanhänger",
       "caption": "Transport von Baustellenausrüstung"
@@ -32,12 +32,14 @@
     {
       "title": "Facility Management",
       "text": "Wir übernehmen die Rundum-Pflege und das Facility Management für Ihr Einfamilienhaus, Mehrfamilienhaus oder Ihre Gewerbeimmobilie. Gemeinsam mit Ihnen stimmen wir die anfallenden Arbeiten auf den Bedarf Ihres Objekts ab und kümmern uns zuverlässig um ein gepflegtes Erscheinungsbild. So bleibt Ihre Immobilie gut betreut, regelmäßige Aufgaben werden Ihnen abgenommen und Sie müssen sich nicht selbst um die laufende Pflege kümmern.",
-      "image": "/images/ee170cd9-987b-4ae2-9af3-0a732b85532d-1.jpg",
-      "alt": "Orangefarbener Pritschen-Lkw am Rand einer Grünfläche"
+      "image": "/images/transportfahrzeug-mit-anhaenger.jpg",
+      "alt": "VW Bus mit Anhänger"
     },
     {
       "title": "Brennholzservice mit Lieferung frei Haus",
-      "text": "Wir liefern ofenfertiges Brennholz aus dem Odenwald frei Haus. Verschiedene Längen 25 cm, 33 cm 50 cm, ofenfertig oder frisch, verschiedene Holzarten wie Eiche, Buche, Bucke, Fichte und andere"
+      "text": "Wir liefern ofenfertiges Brennholz aus dem Odenwald frei Haus. Verschiedene Längen 25 cm, 33 cm 50 cm, ofenfertig oder frisch, verschiedene Holzarten wie Eiche, Buche, Bucke, Fichte und andere",
+      "image": "/images/baumfaellung.jpg",
+      "alt": "Unimog bei Brennholzernte"
     }
   ]
 }
