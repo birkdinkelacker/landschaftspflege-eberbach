@@ -11,7 +11,7 @@
     {
       "title": "Landschaftspflege mit Holzverladung und Abtransport",
       "image": "/images/forstarbeiten.jpeg",
-      "alt": "Holzverladung mit einem Ladekran",
+      "alt": "Holzverladung mit Unimog, Traktor und Holzladekran",
       "text": "Baumstämme werden mit dem Ladekran auf den Anhänger verladen."
     },
     {
@@ -29,13 +29,13 @@
     {
       "title": "Garten mit bewachsener Grundstücksgrenze",
       "image": "/images/garten-mit-bewachsener-grenze.jpg",
-      "alt": "Garten mit Rasen, Sträuchern und dichtem Bewuchs entlang eines Zauns",
+      "alt": "Garten mit dichtem Bewuchs entlang eines Zauns",
       "text": "Grünfläche mit Sträuchern und dichtem Bewuchs an der Grundstücksgrenze."
     },
     {
       "title": "Heckenschnitt an der Grundstücksgrenze",
       "image": "/images/heckenschnitt-vorderansicht.jpg",
-      "alt": "Geschnittene grüne Hecke neben einem gepflasterten Gehweg",
+      "alt": "Geschnittene grüne Hecke neben einem  Gehweg",
       "text": "Blick auf die geschnittene Hecke entlang des Gehwegs."
     },
     {
@@ -51,7 +51,7 @@
       "text": "Gehölze entlang einer Stützmauer an der Garageneinfahrt."
     },
     {
-      "title": "Mäharbeiten mit dem Traktor",
+      "title": "Mäh- und Mulcharbeiten mit dem Traktor",
       "image": "/images/rasenpflege.jpg",
       "alt": "Blauer Traktor mit orangefarbenem Mähgerät auf einer gemähten Hangfläche",
       "text": "Traktor und Mähgerät auf einer bereits gemähten Grünfläche am Hang."
@@ -71,7 +71,7 @@
     {
       "title": "Grünfläche am Gehölzrand",
       "image": "/images/gruenflaeche-am-gehoelzrand.jpg",
-      "alt": "Offene Grünfläche vor einem dichten Gehölzbestand",
+      "alt": "Offene Grünfläche mit Wildsauschden vor einem dichten Gehölzbestand",
       "text": "Blick auf eine offene Grünfläche am Rand eines Gehölzbestands."
     },
     {
@@ -125,7 +125,7 @@
     {
       "title": "Transport von Baustellenausrüstung",
       "image": "/images/transport.jpeg",
-      "alt": "Unimog mit Kran auf Transportanhänger",
+      "alt": "Unimog mit gezogenen Baustellenkran",
       "text": "Ein Kran wird mit dem Unimog zur Baustelle transportiert."
     },
     {
